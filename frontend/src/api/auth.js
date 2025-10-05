@@ -30,7 +30,7 @@ class AuthAPI {
     return Promise.resolve();
   }
 
-  async getCurrentSession(): Promise<AuthSession | null> {
+  async getCurrentSession() {
     const sessionData = sessionStorage.getItem('authSession');
     if (sessionData) {
       const session = JSON.parse(sessionData) as AuthSession;
