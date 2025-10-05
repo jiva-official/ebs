@@ -10,7 +10,7 @@ class DonorAPI {
     return Promise.resolve([...this.donors]);
   }
 
-  async getDonorById(id: string): Promise<Donor | null> {
+  async getDonorById(id) {
     const donor = this.donors.find(d => d.id === id);
     return Promise.resolve(donor || null);
   }
