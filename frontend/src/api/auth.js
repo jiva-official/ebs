@@ -25,7 +25,7 @@ class AuthAPI {
     }
   }
 
-  async logout(): Promise<void> {
+  async logout() {
     sessionStorage.removeItem('authSession');
     return Promise.resolve();
   }
