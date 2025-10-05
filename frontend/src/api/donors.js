@@ -52,7 +52,7 @@ class DonorAPI {
     return Promise.resolve(filtered);
   }
 
-  async getDonorsByBloodGroup(bloodGroup: string): Promise<Donor[]> {
+  async getDonorsByBloodGroup(bloodGroup) {
     const filtered = this.donors.filter(donor => donor.bloodGroup === bloodGroup && donor.isAvailable);
     return Promise.resolve(filtered);
   }
