@@ -15,8 +15,8 @@ class DonorAPI {
     return Promise.resolve(donor || null);
   }
 
-  async createDonor(donorData: Omit<Donor, 'id' | 'registrationDate'>): Promise<Donor> {
-    const newDonor: Donor = {
+  async createDonor(donorData) {
+    const newDonor = {
       ...donorData,
       id: Date.now().toString(),
       registrationDate: new Date().toISOString().split('T')[0]
