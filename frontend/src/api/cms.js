@@ -8,7 +8,7 @@ class CMSAPI {
     return Promise.resolve(stored ? JSON.parse(stored) : mockSlides);
   }
 
-  async saveSlides(slides: Slide[]): Promise<void> {
+  async saveSlides(slides) {
     localStorage.setItem('cms_slides', JSON.stringify(slides));
     return Promise.resolve();
   }
