@@ -14,19 +14,19 @@ class CMSAPI {
   }
 
   // News management
-  async getNews(): Promise<NewsItem[]> {
+  async getNews() {
     const stored = localStorage.getItem('cms_news');
     return Promise.resolve(stored ? JSON.parse(stored) : mockNews);
   }
 
-  async saveNews(news: NewsItem[]): Promise<void> {
+  async saveNews(news) {
     localStorage.setItem('cms_news', JSON.stringify(news));
     return Promise.resolve();
   }
 
-  async createNewsItem(newsData: Omit<NewsItem, 'id' | 'publishDate'>): Promise<NewsItem> {
+  async createNewsItem(newsData) {
     const news = await this.getNews();
-    const newItem: NewsItem = {
+    const newItem = {
       ...newsData,
       id: Date.now().toString(),
       publishDate: new Date().toISOString().split('T')[0]
@@ -37,19 +37,19 @@ class CMSAPI {
   }
 
   // Urgent alerts management
-  async getUrgentAlerts(): Promise<UrgentAlert[]> {
+  async getUrgentAlerts() {
     const stored = localStorage.getItem('cms_urgent_alerts');
     return Promise.resolve(stored ? JSON.parse(stored) : mockUrgentAlerts);
   }
 
-  async saveUrgentAlerts(alerts: UrgentAlert[]): Promise<void> {
+  async saveUrgentAlerts(alerts) {
     localStorage.setItem('cms_urgent_alerts', JSON.stringify(alerts));
     return Promise.resolve();
   }
 
-  async createUrgentAlert(alertData: Omit<UrgentAlert, 'id' | 'createdDate'>): Promise<UrgentAlert> {
+  async createUrgentAlert(alertData) {
     const alerts = await this.getUrgentAlerts();
-    const newAlert: UrgentAlert = {
+    const newAlert = {
       ...alertData,
       id: Date.now().toString(),
       createdDate: new Date().toISOString().split('T')[0]
@@ -60,19 +60,19 @@ class CMSAPI {
   }
 
   // Camps management
-  async getCamps(): Promise<Camp[]> {
+  async getCamps() {
     const stored = localStorage.getItem('cms_camps');
     return Promise.resolve(stored ? JSON.parse(stored) : mockCamps);
   }
 
-  async saveCamps(camps: Camp[]): Promise<void> {
+  async saveCamps(camps) {
     localStorage.setItem('cms_camps', JSON.stringify(camps));
     return Promise.resolve();
   }
 
-  async createCamp(campData: Omit<Camp, 'id' | 'registeredDonors'>): Promise<Camp> {
+  async createCamp(campData) {
     const camps = await this.getCamps();
-    const newCamp: Camp = {
+    const newCamp = {
       ...campData,
       id: Date.now().toString(),
       registeredDonors: []
