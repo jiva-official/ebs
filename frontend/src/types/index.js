@@ -1,18 +1,22 @@
-export interface Donor {
-  id: string;
-  name: string;
-  email: string;
-  phone: string;
-  bloodGroup: 'A+' | 'A-' | 'B+' | 'B-' | 'AB+' | 'AB-' | 'O+' | 'O-';
-  age: number;
-  address: string;
-  city: string;
-  state: string;
-  lastDonated?: string;
-  isAvailable: boolean;
-  registrationDate: string;
-  emergencyContact?: string;
-}
+// Type definitions converted to JSDoc comments for reference
+// These can be used with @typedef in JSDoc or for reference
+
+// Donor type definition
+// {
+//   id: string,
+//   name: string,
+//   email: string, 
+//   phone: string,
+//   bloodGroup: 'A+' | 'A-' | 'B+' | 'B-' | 'AB+' | 'AB-' | 'O+' | 'O-',
+//   age: number,
+//   address: string,
+//   city: string,
+//   state: string,
+//   lastDonated?: string,
+//   isAvailable: boolean,
+//   registrationDate: string,
+//   emergencyContact?: string
+// }
 
 export interface Camp {
   id: string;
