@@ -1,9 +1,8 @@
-import { AuthSession } from '../types';
 import { mockAdminCredentials } from '../data/mockData';
 
 // TODO: Replace with real authentication API calls
 class AuthAPI {
-  async login(username: string, password: string): Promise<AuthSession> {
+  async login(username, password) {
     // Mock validation
     if (username === mockAdminCredentials.username && password === mockAdminCredentials.password) {
       const mockSession: AuthSession = {
