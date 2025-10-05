@@ -44,7 +44,7 @@ class AuthAPI {
     return Promise.resolve(null);
   }
 
-  async validateToken(token: string): Promise<boolean> {
+  async validateToken(token) {
     const sessionData = sessionStorage.getItem('authSession');
     if (sessionData) {
       const session = JSON.parse(sessionData);
