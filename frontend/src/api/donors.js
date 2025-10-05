@@ -6,7 +6,7 @@ class DonorAPI {
     this.donors = [...mockDonors];
   }
 
-  async getAllDonors(): Promise<Donor[]> {
+  async getAllDonors() {
     return Promise.resolve([...this.donors]);
   }
 
