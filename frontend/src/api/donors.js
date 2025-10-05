@@ -57,7 +57,7 @@ class DonorAPI {
     return Promise.resolve(filtered);
   }
 
-  async sendInvite(donorIds: string[], campId: string): Promise<void> {
+  async sendInvite(donorIds, campId) {
     // Mock sending invites to selected donors
     console.log(`Sending invites to donors: ${donorIds.join(', ')} for camp: ${campId}`);
     return Promise.resolve();
