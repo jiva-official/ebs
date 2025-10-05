@@ -1,9 +1,10 @@
-import { Donor } from '../types';
 import { mockDonors } from '../data/mockData';
 
 // TODO: Replace with real API calls to Spring Boot backend
 class DonorAPI {
-  private donors: Donor[] = [...mockDonors];
+  constructor() {
+    this.donors = [...mockDonors];
+  }
 
   async getAllDonors(): Promise<Donor[]> {
     return Promise.resolve([...this.donors]);
