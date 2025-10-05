@@ -5,7 +5,7 @@ class AuthAPI {
   async login(username, password) {
     // Mock validation
     if (username === mockAdminCredentials.username && password === mockAdminCredentials.password) {
-      const mockSession: AuthSession = {
+      const mockSession = {
         token: 'mock-jwt-token-' + Date.now(),
         user: {
           id: '1',
