@@ -33,7 +33,7 @@ class AuthAPI {
   async getCurrentSession() {
     const sessionData = sessionStorage.getItem('authSession');
     if (sessionData) {
-      const session = JSON.parse(sessionData) as AuthSession;
+      const session = JSON.parse(sessionData);
       // Check if session is expired
       if (new Date(session.expiresAt) > new Date()) {
         return Promise.resolve(session);
@@ -47,7 +47,7 @@ class AuthAPI {
   async validateToken(token: string): Promise<boolean> {
     const sessionData = sessionStorage.getItem('authSession');
     if (sessionData) {
-      const session = JSON.parse(sessionData) as AuthSession;
+      const session = JSON.parse(sessionData);
       return Promise.resolve(session.token === token && new Date(session.expiresAt) > new Date());
     }
     return Promise.resolve(false);
