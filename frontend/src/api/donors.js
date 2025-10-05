@@ -34,7 +34,7 @@ class DonorAPI {
     return Promise.resolve(this.donors[index]);
   }
 
-  async deleteDonor(id: string): Promise<void> {
+  async deleteDonor(id) {
     const index = this.donors.findIndex(d => d.id === id);
     if (index === -1) {
       return Promise.reject(new Error('Donor not found'));
