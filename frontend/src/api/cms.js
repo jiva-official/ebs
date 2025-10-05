@@ -1,10 +1,9 @@
-import { Slide, NewsItem, UrgentAlert, Camp } from '../types';
 import { mockSlides, mockNews, mockUrgentAlerts, mockCamps } from '../data/mockData';
 
 // TODO: Replace with real CMS API calls to Spring Boot backend
 class CMSAPI {
   // Slides management
-  async getSlides(): Promise<Slide[]> {
+  async getSlides() {
     const stored = localStorage.getItem('cms_slides');
     return Promise.resolve(stored ? JSON.parse(stored) : mockSlides);
   }
