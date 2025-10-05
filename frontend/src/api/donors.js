@@ -43,7 +43,7 @@ class DonorAPI {
     return Promise.resolve();
   }
 
-  async searchDonors(query: string): Promise<Donor[]> {
+  async searchDonors(query) {
     const filtered = this.donors.filter(donor => 
       donor.name.toLowerCase().includes(query.toLowerCase()) ||
       donor.bloodGroup.toLowerCase().includes(query.toLowerCase()) ||
