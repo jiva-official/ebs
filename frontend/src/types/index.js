@@ -18,71 +18,13 @@
 //   emergencyContact?: string
 // }
 
-export interface Camp {
-  id: string;
-  name: string;
-  date: string;
-  time: string;
-  location: string;
-  address: string;
-  organizer: string;
-  contactNumber: string;
-  description: string;
-  registeredDonors: string[];
-  status: 'upcoming' | 'ongoing' | 'completed';
-}
+// Additional type definitions for reference:
 
-export interface Slide {
-  id: string;
-  title: string;
-  description: string;
-  imageUrl: string;
-  buttonText?: string;
-  buttonLink?: string;
-  isActive: boolean;
-}
+// Camp: { id, name, date, time, location, address, organizer, contactNumber, description, registeredDonors: string[], status: 'upcoming' | 'ongoing' | 'completed' }
+// Slide: { id, title, description, imageUrl, buttonText?, buttonLink?, isActive }
+// NewsItem: { id, title, content, publishDate, author, imageUrl?, isUrgent? }
+// UrgentAlert: { id, bloodGroup, urgency: 'critical' | 'urgent' | 'moderate', patientName, hospitalName, contactNumber, location, description, createdDate, unitsNeeded }
+// AuthSession: { token, user: { id, username, role: 'admin' | 'donor', name }, expiresAt }
+// DonationCertificate: { id, donorId, donorName, donationDate, bloodGroup, certificateNumber, issuedBy, ngoName }
 
-export interface NewsItem {
-  id: string;
-  title: string;
-  content: string;
-  publishDate: string;
-  author: string;
-  imageUrl?: string;
-  isUrgent?: boolean;
-}
-
-export interface UrgentAlert {
-  id: string;
-  bloodGroup: string;
-  urgency: 'critical' | 'urgent' | 'moderate';
-  patientName: string;
-  hospitalName: string;
-  contactNumber: string;
-  location: string;
-  description: string;
-  createdDate: string;
-  unitsNeeded: number;
-}
-
-export interface AuthSession {
-  token: string;
-  user: {
-    id: string;
-    username: string;
-    role: 'admin' | 'donor';
-    name: string;
-  };
-  expiresAt: string;
-}
-
-export interface DonationCertificate {
-  id: string;
-  donorId: string;
-  donorName: string;
-  donationDate: string;
-  bloodGroup: string;
-  certificateNumber: string;
-  issuedBy: string;
-  ngoName: string;
-}
+// This file serves as type reference for the JavaScript implementation
