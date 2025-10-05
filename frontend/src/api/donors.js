@@ -25,7 +25,7 @@ class DonorAPI {
     return Promise.resolve(newDonor);
   }
 
-  async updateDonor(id: string, updates: Partial<Donor>): Promise<Donor> {
+  async updateDonor(id, updates) {
     const index = this.donors.findIndex(d => d.id === id);
     if (index === -1) {
       return Promise.reject(new Error('Donor not found'));
